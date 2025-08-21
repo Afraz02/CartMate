@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="ShowActionBar" parent="Theme.MaterialComponents.DayNight">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/cart_orange</item>
+        <item name="colorPrimaryVariant">@color/cart_orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/check_teal</item>
+        <item name="colorSecondaryVariant">@color/check_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Background and Surface -->
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_dark_green</item>
+        <item name="colorOnBackground">@color/text_dark_green</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/check_teal</item>
+    </style>
+</resources>

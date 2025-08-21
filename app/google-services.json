@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "109579705448",
+    "project_id": "cart-mate-443ad",
+    "storage_bucket": "cart-mate-443ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109579705448:android:be71a976a6f8edb172afdd",
+        "android_client_info": {
+          "package_name": "com.example.cartmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUOsFG36ljm9ZQpa9u4ICh3sdiS5SBESs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

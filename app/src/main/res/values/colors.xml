@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cart_orange">#F76B00</color>
+    <color name="check_teal">#00B4A8</color>
+    <color name="text_dark_green">#0D594C</color>
+    <color name="tagline_gray">#3E3E50</color>
+    <color name="white">#FFFFFF</color> <!-- Optional background or accent -->
+    <color name="red">#FF0000</color>
+</resources>

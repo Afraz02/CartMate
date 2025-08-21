@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- Heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="@color/cart_orange"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Profile Image -->
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/profileImage"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ak"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="16dp" />
+
+
+        <!-- Change Image Button -->
+        <Button
+            android:id="@+id/changeImgBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Change Image"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/check_teal"
+            android:textColor="@color/white" />
+
+
+        <!-- CardView with profile details and buttons -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            card_view:cardCornerRadius="16dp"
+            card_view:cardElevation="8dp"
+            card_view:cardBackgroundColor="@color/white"
+            android:layout_marginBottom="16dp"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_gravity="center">
+
+                <TextView
+                    android:id="@+id/tvName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Name: -"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:textColor="@color/tagline_gray"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/tvEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Email: -"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:textColor="@color/tagline_gray"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/tvPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Phone: -"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:textColor="@color/tagline_gray"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp" />
+
+
+
+
+                <Button
+                    android:id="@+id/editProfileBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Edit Profile"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:backgroundTint="@color/check_teal"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="8dp" />
+
+                <Button
+                    android:id="@+id/orderHistoryBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Order History"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:backgroundTint="@color/tagline_gray"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="10dp" />
+
+
+                <Button
+                    android:id="@+id/changePasswordBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Change Password"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:backgroundTint="@color/tagline_gray"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="10dp" />
+
+
+                <Button
+                    android:id="@+id/logoutProfileBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Logout"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:backgroundTint="@color/cart_orange"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="20dp" />
+
+                <TextView
+                    android:id="@+id/tvprofile"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Token"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:textIsSelectable="true"
+                    android:layout_marginTop="16dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>

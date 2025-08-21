@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Cart mate</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="no_internet">No Internet Connection</string>
+    <string name="no_internet_message">Please check your network settings and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="no_internet_icon">No internet icon</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

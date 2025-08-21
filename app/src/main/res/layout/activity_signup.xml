@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/white">
+
+    <!-- Logo Image -->
+
+    <!-- Sign Up Heading -->
+    <TextView
+        android:id="@+id/signupHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sign Up"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/text_dark_green"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Signup Form Card -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        card_view:cardCornerRadius="16dp"
+        card_view:cardElevation="8dp"
+        android:backgroundTint="@color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name"
+            android:fontFamily="@font/poppins_semibold"
+            android:inputType="textPersonName"
+            android:backgroundTint="@color/cart_orange"
+            android:textColor="@color/text_dark_green"
+            android:textColorHint="@color/tagline_gray" />
+
+            <EditText
+                android:id="@+id/usernameInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Username"
+                android:fontFamily="@font/poppins_semibold"
+                android:inputType="textPersonName"
+                android:backgroundTint="@color/cart_orange"
+                android:textColor="@color/text_dark_green"
+                android:textColorHint="@color/tagline_gray" />
+
+            <EditText
+                android:id="@+id/emailInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:fontFamily="@font/poppins_semibold"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/cart_orange"
+                android:textColor="@color/text_dark_green"
+                android:textColorHint="@color/tagline_gray" />
+
+            <EditText
+                android:id="@+id/mobileInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Mobile Number"
+                android:fontFamily="@font/poppins_semibold"
+                android:inputType="phone"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/cart_orange"
+                android:textColor="@color/text_dark_green"
+                android:textColorHint="@color/tagline_gray" />
+
+            <EditText
+                android:id="@+id/passwordInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:fontFamily="@font/poppins_semibold"
+                android:inputType="textPassword"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/cart_orange"
+                android:textColor="@color/text_dark_green"
+                android:textColorHint="@color/tagline_gray" />
+
+            <EditText
+                android:id="@+id/confirmPasswordInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Confirm Password"
+                android:fontFamily="@font/poppins_semibold"
+                android:inputType="textPassword"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/cart_orange"
+                android:textColor="@color/text_dark_green"
+                android:textColorHint="@color/tagline_gray" />
+
+            <Button
+                android:id="@+id/signupButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sign Up"
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/check_teal"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Search Bar Card -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        card_view:cardCornerRadius="20dp"
+        card_view:cardElevation="8dp"
+        card_view:cardBackgroundColor="@color/white"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:weightSum="1">
+
+            <EditText
+                android:id="@+id/searchInput"
+                android:padding="15sp"
+                android:hint="Search groceries..."
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_width="0dp"
+                android:layout_weight="0.80"
+                android:layout_height="wrap_content"
+                app:backgroundTint="@color/check_teal"
+                android:textColor="@color/tagline_gray"
+                android:textColorHint="@color/tagline_gray" />
+
+            <ImageButton
+                android:id="@+id/searchButton"
+                android:src="@drawable/ic_mic"
+                android:background="@android:color/transparent"
+                app:tint="@color/check_teal"
+                android:layout_marginStart="12dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_weight="0.10" />
+
+            <ImageButton
+                android:id="@+id/micButton"
+                android:src="@drawable/ic_seasrch"
+                android:background="@android:color/transparent"
+                app:tint="@color/check_teal"
+                android:layout_marginStart="12dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_weight="0.10" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Title -->
+    <TextView
+        android:text="Popular Searches"
+        android:fontFamily="@font/poppins_semibold"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/check_teal"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- RecyclerView for product list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/searchRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        tools:listitem="@layout/item_product_card" />
+
+</LinearLayout>
